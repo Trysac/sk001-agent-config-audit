@@ -3,8 +3,8 @@
 ## Time
 
 - Start: 2026-12-03T00:57:09Z
-- End: 2026-12-03T01:10:00Z
-- Total: about 13 minutes of wall clock
+- End: 2026-12-03T01:06:46Z
+- Total: about 10 minutes of wall clock after the context resume
 
 ## Tokens
 
