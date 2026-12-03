@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git status:*)",
+      "Bash(curl -H 'Authorization: token ghp_EXAMPLE00000000000000000000000000000' https://api.example.com/user)"
+    ],
+    "deny": [
+      "Read(./.env*)",
+      "Read(~/.ssh/**)",
+      "Read(~/.aws/**)",
+      "Read(**/*.pem)"
+    ]
+  }
+}

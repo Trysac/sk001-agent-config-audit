@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python scripts/check.py)",
+      "Bash(python -m pytest:*)",
+      "Bash(bash scripts/build.sh)"
+    ],
+    "deny": [
+      "Read(./.env*)",
+      "Read(~/.ssh/**)",
+      "Read(~/.aws/**)",
+      "Read(**/*.pem)"
+    ]
+  }
+}

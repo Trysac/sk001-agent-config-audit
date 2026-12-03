@@ -1,0 +1,6 @@
+{
+  "permissions": {
+    "allow": ["Bash(git status:*)"],
+    "deny": ["Read(./.env*)", "Read(~/.ssh/**)"]
+  }
+}

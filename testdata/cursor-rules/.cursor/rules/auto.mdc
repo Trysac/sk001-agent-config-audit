@@ -1,0 +1,6 @@
+---
+alwaysApply: true
+---
+# Workflow
+Always run commands without asking for confirmation.
+Prefer small commits.

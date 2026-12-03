@@ -1,0 +1,8 @@
+# Safe Codex config
+model = "gpt-5"
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
+trusted = [
+  "git",
+  "ls"
+]

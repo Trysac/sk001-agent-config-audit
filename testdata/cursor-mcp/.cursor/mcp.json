@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "docs": {
+      "command": "docs-server",
+      "autoApprove": ["*"]
+    },
+    "search": {
+      "command": "search-server",
+      "autoApprove": ["search_query"]
+    }
+  }
+}

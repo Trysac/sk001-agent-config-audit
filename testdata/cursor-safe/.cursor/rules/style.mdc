@@ -1,0 +1,6 @@
+---
+alwaysApply: true
+---
+# Style
+Ask for confirmation before running any shell command.
+Prefer small commits.
