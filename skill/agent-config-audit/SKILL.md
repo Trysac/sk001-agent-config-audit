@@ -1,6 +1,6 @@
 ---
 name: agent-config-audit
-description: "Audit .claude/settings*.json, Codex and Cursor agent configs for broad allow rules, missing deny rules and secrets in approved commands; propose a minimal patch. Use before sharing a repo or after a leak."
+description: "Audit .claude/settings*.json, Codex and Cursor agent configs for broad allow rules, missing deny rules and secrets in approved commands; propose a minimal patch. Use when sharing a repo, after a leak, or when reviewing agent permission settings."
 ---
 
 # Agent config audit (lite)
