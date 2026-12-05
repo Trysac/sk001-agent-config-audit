@@ -1,0 +1,17 @@
+# agent-config-audit
+
+> Static audit of coding-agent permission configs (Claude Code, Codex, Cursor). It finds broad `allow` rules, missing `deny` rules and secrets in approved commands, and proposes a minimal patch. Deterministic, offline, stdlib-only Go. It never runs or modifies the files it reads. Go module `github.com/Trysac/sk001-agent-config-audit`, MIT licensed, Go >= 1.22, standard library only.
+
+## Docs
+
+- [README](README.md): problem, install, usage example
+- [AGENTS](AGENTS.md): commands, folder map, conventions, limits
+- [Architecture](docs/ARCHITECTURE.md): packages and their roles
+- [Usage](docs/usage.md): commands, flags and exit codes
+- [Rules](docs/rules.md): rule catalogue
+
+## Optional
+
+- [Testing](docs/TESTING.md): how the tests are organised
+- [Stack](docs/STACK.md): tools used and discarded
+- [Changelog](CHANGELOG.md): release history
