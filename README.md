@@ -12,6 +12,18 @@ go install github.com/Trysac/sk001-agent-config-audit/cmd/agent-config-audit@lat
 go build -o agent-config-audit ./cmd/agent-config-audit
 ```
 
+## Use it in an agent
+
+The skill is the folder `skill/agent-config-audit/`. Copy it to where your agent looks for skills; for Claude Code:
+
+```sh
+git clone --depth 1 https://github.com/Trysac/sk001-agent-config-audit.git
+mkdir -p ~/.claude/skills
+cp -r sk001-agent-config-audit/skill/agent-config-audit ~/.claude/skills/
+```
+
+Start a new session and ask for the task ("Review my settings.json for Claude Code.") or call it by name: `/agent-config-audit`.
+
 ## Usage
 
 ```
